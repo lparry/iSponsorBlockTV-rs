@@ -13,8 +13,8 @@ matches, what isn't ported and the intentional differences.
 ## Docker
 
 ```bash
-docker run --rm -it -v /path/to/data:/app/data ghcr.io/lparry-ai/isponsorblocktv-rs --setup-cli
-docker run -d --restart unless-stopped -v /path/to/data:/app/data ghcr.io/lparry-ai/isponsorblocktv-rs
+docker run --rm -it -v /path/to/data:/app/data ghcr.io/lparry/isponsorblocktv-rs --setup-cli
+docker run -d --restart unless-stopped -v /path/to/data:/app/data ghcr.io/lparry/isponsorblocktv-rs
 ```
 
 Or use [docker-compose.yml](docker-compose.yml). Network discovery during setup needs

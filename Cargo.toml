@@ -34,5 +34,5 @@ strip = true
 panic = "abort"
 
 [dev-dependencies]
-rumqttd = "0.20.0"
+rumqttd = { version = "0.20.0", default-features = false }
 toml = "1.1.8"

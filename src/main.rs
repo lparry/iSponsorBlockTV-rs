@@ -58,6 +58,9 @@ enum Command {
 /// Use `ring` for TLS: it cross-compiles to every platform the Docker image targets.
 pub fn init_tls() {
     // Errors only if a provider is already installed, which is fine.
+    // rustls 0.23.48 deprecated ring's provider because it lacks post-quantum key exchange;
+    // the aws-lc-rs provider that has it doesn't cross-compile as easily, so keep ring.
+    #[allow(deprecated)]
     let _ = rustls::crypto::ring::default_provider().install_default();
 }
 
